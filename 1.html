@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حجز باقة</title>
+    <link rel="stylesheet" href="accessbilty.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="الصور/شعار.jpg" alt="شعار">
+        </div>
+        <nav class="menu">
+            <a href="Packages_offered and_services.html">الحزم المقدمة والخدمات</a>
+            <a href="Facilities_provided.html">المرافق المقدمة</a>
+            <a href="Who_are_we.html">من نحن</a>
+            <a href="index.html">الصفحة الرئيسية</a>
+            <a href="1.html">صفحة الحجوزات</a>
+        </nav>
+    </header>
+
+    <h2>صفحة الحجوزات</h2>
+
+    <div class="booking-container">
+        <h2>حجز باقة</h2>
+        
+        <form id="bookingForm" onsubmit="event.preventDefault(); showDetails();">
+            <input type="text" id="userName" placeholder="الاسم الكامل" required>
+            <input type="email" id="userEmail" placeholder="البريد الإلكتروني" required>
+            <input type="tel" id="userPhone" placeholder="رقم الهاتف" required>
+            
+            <select id="userPackage" required>
+                <option value="" disabled selected>اختر الباقة</option>
+                <option value="المميزة">المميزة</option>
+                <option value="كلاسيكي">كلاسيكي</option>
+                <option value="اليوم">اليوم</option>
+                <option value="للاقامة الطويلة">للاقامة الطويلة</option>
+            </select>
+            
+            <button type="submit">تأكيد الحجز</button>
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer-right">
+            الهاتف:<br>
+            (077221617)
+        </div>
+        <div class="footer-center">
+            تابعنا عبر صفحاتنا:<br>
+            انستقرام فيسبوك
+        </div>
+        <div class="footer-left">
+            البريد الالكتروني:<br>
+            yyfh@gmail.com
+        </div>
+    </footer>
+
+    <button id="accessibility-btn" onclick="toggleAccessibilityMenu()">♿</button>
+
+    <div id="accessibility-menu">
+        <label style="color: black;"><input type="checkbox" id="check-larger-text" onchange="toggleLargerText()"> تكبير الخط</label><br>
+        <label style="color: black;"><input type="checkbox" id="check-high-contrast" onchange="toggleHighContrast()"> تباين عالي</label><br>
+        <label style="color: black;"><input type="checkbox" id="check-highlight-links" onchange="toggleHighlightLinks()"> تمييز الروابط</label>
+    </div>
+
+    <script src="script.js"></script> 
+</body>
+</html>

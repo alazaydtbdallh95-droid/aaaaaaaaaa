@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لوفينغ هوم - من نحن</title>
+    <link rel="stylesheet" href="accessbilty.css">
+</head>
+<body>
+
+<header>
+    <div class="logo-container">
+        <img src="الصور/شعار.jpg" alt="شعار">
+    </div>
+
+    <nav class="menu">
+        <a href="Packages_offered and_services.html">الحزم المقدمة والخدمات</a>
+        <a href="Facilities_provided.html">المرافق المقدمة</a>
+        <a href="Who_are_we.html">من نحن</a>
+        <a href="index.html">الصفحة الرئيسية</a>
+        <a href="1.html">صفحة الحجوزات</a>
+    </nav>
+</header>
+
+<h2 class="title">من نحن</h2>
+
+<section class="hero">
+    <img src="الصور/2.jpg" alt="صورة كلب">
+</section>
+
+<section class="about-container">
+    <div class="about-row">
+          <span class="about-label">نحن فندق:</span> 
+        <div class="gray-square-box">لوفينغ هومز</div>
+    </div>
+    
+    <p class="about-description">نحن فندق للكلاب لوفينغ هومي واهتمام بها من اجلكم وبسعر رمزي</p>
+</section>
+
+<footer>
+    <div class="footer-right">
+        الهاتف:<br>
+        (077221617)
+    </div>
+    <div class="footer-center">
+        تابعنا عبر صفحاتنا:<br>
+        انستقرام فيسبوك
+    </div>
+    <div class="footer-left">
+        البريد الالكتروني:<br>
+        yyfh@gmail.com
+    </div>
+</footer>
+
+<button id="accessibility-btn" onclick="toggleAccessibilityMenu()">♿</button>
+
+<div id="accessibility-menu">
+    <label style="color: black; display: block; margin-bottom: 5px;">
+        <input type="checkbox" id="check-larger-text" onchange="toggleLargerText()"> تكبير الخط
+    </label>
+    <label style="color: black; display: block; margin-bottom: 5px;">
+        <input type="checkbox" id="check-high-contrast" onchange="toggleHighContrast()"> تباين عالي
+    </label>
+    <label style="color: black; display: block;">
+        <input type="checkbox" id="check-highlight-links" onchange="toggleHighlightLinks()"> تمييز الروابط
+    </label>
+</div>
+
+<script src="script.js"></script> 
+</body>
+</html>

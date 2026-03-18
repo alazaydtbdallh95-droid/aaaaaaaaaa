@@ -1,0 +1,226 @@
+/* 1. الإعدادات العامة لثبات الفوتر والمحتوى */
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column; 
+    min-height: 100vh;
+    padding-top: 90px; 
+    font-family: 'Cairo', sans-serif;
+    direction: rtl; 
+    background: #27256a;
+    color: white;
+    overflow-x: hidden;
+    font-size: 16px;
+}
+
+/* --- عناوين الصفحات --- */
+h1, h2, .title {
+    text-align: center !important;
+    width: 100%;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+/* 2. الهيدر (القائمة العلوية) */
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background: #27256a;
+    display: flex;
+    flex-direction: row-reverse; 
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    border-bottom: 2px solid silver;
+    z-index: 1000;
+    box-sizing: border-box;
+}
+
+.logo-container img {
+    width: 60px; 
+    height: auto;
+    display: block;
+}
+
+.menu {
+    display: flex;
+    gap: 20px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* 3. تنسيق النصوص */
+.text, .text p, section p {
+    font-size: 16px; 
+    line-height: 1.8;
+    margin: 15px 0;
+    text-align: right; 
+    padding: 0 25px;
+    box-sizing: border-box;
+}
+
+/* 4. الصور */
+.hero img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+/* 5. بوكس حجز الباقة (صفحة الحجوزات) */
+.booking-container {
+    background: white;
+    padding: 40px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    width: 90%;
+    max-width: 450px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.booking-container h2 {
+    color: #000000; 
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.booking-container form input, 
+.booking-container form select {
+    padding: 12px 15px;
+    border: 1.5px solid #a8d5b1;
+    border-radius: 12px;
+    font-size: 16px;
+    color: #333;
+    width: 100%;
+    box-sizing: border-box;
+    text-align: right !important;
+    direction: rtl !important;
+}
+
+/* تعديل الزر ليتطابق مع الصورة */
+.booking-container form button {
+    margin-top: 20px;
+    padding: 15px;
+    background-color: #27256a; /* اللون الكحلي الغامق كما في الصورة */
+    color: white;
+    border: none;
+    border-radius: 50px; /* انحناء كامل للزوايا كما في الصورة */
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%; /* ليأخذ عرض النموذج */
+    transition: background 0.3s ease;
+}
+
+.booking-container form button:hover {
+    background-color: #1e1c54; /* تغميق بسيط عند التمرير */
+}
+
+/* 6. الفوتر والوصول */
+footer {
+    background: #9e9e9e; 
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+    color: #ffffff;
+    width: 100%;
+    margin-top: auto;
+}
+
+#accessibility-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+    z-index: 2000;
+    cursor: pointer;
+}
+
+#accessibility-menu {
+    display: none;
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    z-index: 1999;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* 7. خيارات سهولة الوصول */
+body.larger-text { font-size: 125% !important; }
+
+body.high-contrast { 
+    background: #000000 !important; 
+    color: #ffffff !important; 
+}
+
+body.high-contrast header {
+    background: #000000 !important; 
+    border-bottom: 2px solid #ffffff !important; 
+}
+
+body.high-contrast .menu a {
+    color: #ffffff !important;
+}
+
+body.highlight-links a, 
+body.highlight-links .menu a,
+body.high-contrast.highlight-links a,
+body.high-contrast.highlight-links .menu a { 
+    background-color: #ffff00 !important; 
+    color: #0000ff !important; 
+    font-weight: bold !important;
+    text-decoration: underline !important;
+}
+
+/* ========================================= */
+/* إضافات المربع السكني */
+/* ========================================= */
+.about-container { text-align: center; padding: 30px 0; width: 100%; }
+
+.about-label { 
+    position: absolute; 
+    right: 25px; 
+    font-size: 22px; 
+    font-weight: bold; 
+    color: white; 
+}
+
+.gray-square-box { 
+    background-color: #cccccc; 
+    color: black; 
+    display: inline-block; 
+    padding: 12px 45px; 
+    font-size: 20px; 
+    font-weight: bold; 
+    border-radius: 2px; 
+}
+
+.about-description { 
+    font-size: 16px; 
+    color: white; 
+    margin-top: 20px; 
+    line-height: 1.6; 
+}
